@@ -7,13 +7,14 @@ import { map } from 'rxjs/operators';
 import { Artist } from '../models/artist';
 
 import { ArtistPageData } from '../models/artist-page';
+import { environment } from '../../environments/environment';
 
 @Injectable({
   providedIn: 'root'
 })
 export class ArtistService {
   // L'URL del tuo controller Spring Boot
-  private apiUrl = 'http://localhost:8080/api/artists'; 
+  private readonly apiUrl = `${environment.apiUrl}/api/artists`;
 
   constructor(private http: HttpClient) {}
 

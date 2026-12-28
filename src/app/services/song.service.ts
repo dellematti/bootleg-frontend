@@ -3,13 +3,14 @@ import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 
 import { Song } from '../models/song';
+import { environment } from '../../environments/environment';
 
 @Injectable({
   providedIn: 'root',
 })
 export class SongService {
   // L'URL del backend Spring Boot
-  private apiUrl = 'http://localhost:8080/api/songs';
+  private readonly apiUrl = `${environment.apiUrl}/api/songs`;
 
   constructor(private http: HttpClient) {}
 

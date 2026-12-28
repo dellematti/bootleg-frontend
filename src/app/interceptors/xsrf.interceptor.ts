@@ -1,6 +1,7 @@
 import { DOCUMENT, isPlatformBrowser } from '@angular/common';
 import { HttpInterceptorFn } from '@angular/common/http';
 import { inject, PLATFORM_ID } from '@angular/core';
+import { environment } from '../../environments/environment';
 
 function readCookie(doc: Document, name: string): string | null {
   const cookieString = doc.cookie || '';
@@ -35,10 +36,11 @@ export const xsrfAbsoluteUrlInterceptor: HttpInterceptorFn = (req, next) => {
     req.method.toUpperCase()
   );
 
-  const isBackendCall = req.url.startsWith('http://localhost:8080');
+  const apiUrl = environment.apiUrl.replace(/\/$/, '');
+  const isBackendCall = req.url === apiUrl || req.url.startsWith(`${apiUrl}/`);
 
   // Evita di mettere l'header sulla chiamata che serve a ottenere il token stesso
-  const isCsrfBootstrapCall = req.url.startsWith('http://localhost:8080/auth/csrf');
+  const isCsrfBootstrapCall = req.url === `${apiUrl}/auth/csrf`;
 
   if (!isMutatingMethod || !isBackendCall || isCsrfBootstrapCall) {
     return next(req);

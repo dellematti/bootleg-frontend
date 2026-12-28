@@ -26,8 +26,11 @@
         [attr.aria-label]="theme() === 'light' ? 'Attiva tema scuro' : 'Attiva tema chiaro'"
         [attr.aria-pressed]="theme() === 'dark'"
         (click)="toggleTheme()">
-        <span aria-hidden="true">{{ theme() === 'light' ? '☾' : '☀' }}</span>
-        <span>{{ theme() === 'light' ? 'Scuro' : 'Chiaro' }}</span>
+        @if (theme() === 'light') {
+          <span aria-hidden="true">☾</span>
+        } @else {
+          <span aria-hidden="true">☀</span>
+        }
       </button>
 
       <ng-container *ngIf="authService.authVm$ | async as auth">

@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
-
 /* ==========================================================================
    1. STRUTTURA GENERALE & LAYOUT UNDERGROUND
    ========================================================================== */
@@ -514,7 +512,7 @@
 }
 
 .search-input-field { padding: 14px 18px; }
-.search-input-field:focus-within { border-color: var(--accent); }
+.search-input-field:focus-within { border-color: var(--accent); background: var(--surface); }
 .search-icon { color: var(--accent); }
 .search-input-field input { color: var(--text); font-size: 0.95rem; }
 .search-input-field input::placeholder { color: var(--muted); }

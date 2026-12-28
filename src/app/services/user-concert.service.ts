@@ -2,12 +2,13 @@ import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { UserConcertLog } from '../models/user-concert-log';
+import { environment } from '../../environments/environment';
 
 @Injectable({
   providedIn: 'root'
 })
 export class UserConcertService {
-  private apiUrl = 'http://localhost:8080/api/users/me/attended-concerts';
+  private readonly apiUrl = `${environment.apiUrl}/api/users/me/attended-concerts`;
   private httpOptions = { withCredentials: true };
 
   constructor(private http: HttpClient) {}

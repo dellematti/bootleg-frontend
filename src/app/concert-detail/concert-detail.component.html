@@ -66,6 +66,7 @@
                 <button 
                   class="btn-attended-toggle" 
                   [class.active]="isAttended()" 
+                  [attr.aria-pressed]="isAttended()"
                   (click)="toggleAttendance()">
                   <span>{{ isAttended() ? 'Partecipato' : 'Ho partecipato' }}</span>
                 </button>

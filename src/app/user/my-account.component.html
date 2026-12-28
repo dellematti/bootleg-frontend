@@ -1,9 +1,6 @@
 <div class="account-page-container">
   
   <header class="profile-header">
-    <div class="profile-avatar">
-      <span>👤</span>
-    </div>
     <div class="profile-info">
       <h1>Il tuo Diario Live</h1>
       <p class="profile-stats">
@@ -32,12 +29,9 @@
         @for (log of attendedConcerts(); track log.id; let first = $first) {
           <div class="diary-card">
             
-            <div class="card-image-box" [routerLink]="['/concert', log.concertId]">
+            <a class="card-image-box" [routerLink]="['/concert', log.concertId]" [attr.aria-label]="'Apri la scaletta di ' + log.artistName">
               <img [src]="log.imageUrl" [alt]="log.artistName" [loading]="first ? 'eager' : 'lazy'" decoding="async">
-              <div class="card-overlay">
-                <span>Vedi Scaletta →</span>
-              </div>
-            </div>
+            </a>
 
             <div class="card-content">
               <div class="card-meta-row">

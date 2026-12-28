@@ -6,6 +6,7 @@ import { Observable } from 'rxjs';
 
 import { Song } from '../models/song';
 import { Album } from '../models/album';
+import { environment } from '../../environments/environment';
 
 @Component({
   standalone: true,
@@ -28,12 +29,12 @@ export class AlbumDetailComponent {
 
     // ✅ songs dell’album
     this.songs$ = this.http.get<Song[]>(
-      `http://localhost:8080/api/albums/${this.albumId}/songs`
+      `${environment.apiUrl}/api/albums/${this.albumId}/songs`
     );
 
     // ✅ info album
     this.album$ = this.http.get<Album>(
-      `http://localhost:8080/api/albums/${this.albumId}`
+      `${environment.apiUrl}/api/albums/${this.albumId}`
     );
   }
 

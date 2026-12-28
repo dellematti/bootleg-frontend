@@ -21,6 +21,11 @@ export class LoginComponent {
   };
 
   errorMessage: string = '';
+  passwordVisible = false;
+
+  togglePasswordVisibility(): void {
+    this.passwordVisible = !this.passwordVisible;
+  }
 
   constructor(
     private authService: AuthService,

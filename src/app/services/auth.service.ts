@@ -14,6 +14,7 @@ import {
 import { LoginRequest } from '../models/login-request';
 import { RegisterRequest } from '../models/register-request';
 import { FORWARD_BROWSER_COOKIES } from '../interceptors/ssr-cookie.interceptor';
+import { environment } from '../../environments/environment';
 
 
 type AuthUser = any | null;
@@ -32,7 +33,7 @@ interface AuthVm {
 })
 export class AuthService {
 
-  private readonly baseUrl = 'http://localhost:8080/auth';
+  private readonly baseUrl = `${environment.apiUrl}/auth`;
 
   // undefined = non inizializzato
   // null = inizializzato ma non autenticato

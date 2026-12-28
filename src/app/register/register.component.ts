@@ -22,6 +22,18 @@ export class RegisterComponent {
 
   successMessage = '';
   errorMessage = '';
+  confirmPassword = '';
+  passwordVisible = false;
+  confirmPasswordVisible = false;
+  passwordMismatch = false;
+  
+  togglePasswordVisibility(): void {
+    this.passwordVisible = !this.passwordVisible;
+  }
+
+  toggleConfirmPasswordVisibility(): void {
+    this.confirmPasswordVisible = !this.confirmPasswordVisible;
+  }
   
   constructor(
     private authService: AuthService,
@@ -30,6 +42,11 @@ export class RegisterComponent {
 
 
   onRegister(): void {
+    this.errorMessage = '';
+    this.passwordMismatch = this.request.password !== this.confirmPassword;
+    if (this.passwordMismatch) {
+      return;
+    }
 
     this.authService.register(this.request).subscribe({
       next: () => {
