@@ -1,0 +1,12 @@
+{
+  "/api/**": {
+    "target": "https://onbootleg.com",
+    "secure": true,
+    "changeOrigin": true
+  },
+  "/auth/**": {
+    "target": "https://onbootleg.com",
+    "secure": true,
+    "changeOrigin": true
+  }
+}

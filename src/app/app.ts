@@ -16,7 +16,7 @@ type ColorTheme = 'light' | 'dark';
   }
 })
 export class App implements OnInit {
-  readonly theme = signal<ColorTheme>('light');
+  readonly theme = signal<ColorTheme>('dark');
 
   constructor(
     public authService: AuthService,
@@ -26,9 +26,9 @@ export class App implements OnInit {
 
   ngOnInit(): void {
     if (isPlatformBrowser(this.platformId)) {
-      let initialTheme: ColorTheme = 'light';
+      let initialTheme: ColorTheme = 'dark';
       try {
-        initialTheme = localStorage.getItem('bootleg-theme') === 'dark' ? 'dark' : 'light';
+        initialTheme = localStorage.getItem('bootleg-theme') === 'light' ? 'light' : 'dark';
       } catch {}
       this.applyTheme(initialTheme);
     }

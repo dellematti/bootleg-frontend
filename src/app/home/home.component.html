@@ -13,9 +13,10 @@
     <!-- BARRA DI RICERCA REALE E FUNZIONANTE -->
     <div class="search-wrapper" #searchWrapper>
       <div class="search-input-field">
-        <!-- Icona di ricerca 
-        <span class="search-icon">🔍</span>
-        -->
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <circle cx="10.8" cy="10.8" r="6.8"/>
+          <path d="m16 16 4.2 4.2"/>
+        </svg>
         <input 
           #searchBox
           type="text" 
@@ -130,7 +131,8 @@
             </div>
             <div class="poster-details">
               <h3 [title]="concert.name">{{ concert.name }}</h3>
-              <p class="poster-date">📅 {{ concert.date }}</p>
+              <!--<p class="poster-date">📅 {{ concert.date }}</p>-->
+              <p class="poster-date">{{ concert.date }}</p>
               <a [href]="concert.ticketUrl" target="_blank" class="poster-link">
                 Info Biglietti
               </a>
@@ -145,17 +147,14 @@
   <!-- Spiega il senso del sito a chi non è loggato, senza usare dati finti -->
   <section class="features-explainer-grid">
     <div class="feature-box">
-      <span class="feat-icon">📖</span>
       <h3>Il tuo diario di transenna</h3>
       <p>Crea l'archivio storico di tutti i concerti a cui hai partecipato. Non dimenticare mai una data, una lineup o un'emozione.</p>
     </div>
     <div class="feature-box">
-      <span class="feat-icon">⭐</span>
       <h3>Vota l'esperienza</h3>
       <p>Com'era l'acustica? E l'energia della band? Dai un voto in stelle e scrivi la tua recensione per i posteri.</p>
     </div>
     <div class="feature-box">
-      <span class="feat-icon">🎟️</span>
       <h3>Pianifica il futuro</h3>
       <p>Salva i tour dei tuoi artisti preferiti nella tua Wishlist personale per ricevere promemoria prima che i biglietti vadano sold-out.</p>
     </div>

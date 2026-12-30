@@ -96,9 +96,12 @@
   background: #141418;
 }
 
-.search-icon { 
-  font-size: 1rem; 
-  color: #626272; 
+.search-icon {
+  display: block;
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  color: #626272;
 }
 
 .search-input-field input {
@@ -387,12 +390,6 @@
   padding: 0; 
   border-radius: 0;
   border: none;
-}
-
-/* Icone color neon ad alto impatto */
-.feat-icon { 
-  font-size: 1.3rem; 
-  color: #ccff00; 
 }
 
 .feature-box h3 { 
@@ -713,7 +710,6 @@
 .compact-poster-card:hover .poster-link { border-color: var(--accent); background: var(--accent); color: var(--app-button-text); }
 
 .features-explainer-grid { gap: 28px; border-color: var(--line); padding-top: 32px; }
-.feat-icon { color: var(--warm); }
 .feature-box h3 { color: var(--text); font-family: 'Space Grotesk', sans-serif; letter-spacing: 0; text-transform: none; }
 .feature-box p { color: var(--muted); }
 .loading-shimmer { border-color: var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); font-family: 'DM Sans', sans-serif; text-transform: none; }

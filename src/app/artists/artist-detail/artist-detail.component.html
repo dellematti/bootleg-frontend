@@ -26,7 +26,7 @@
           <span class="category-tag">ARCHIVIO VIRTUAL TICKET</span>
           <h1 class="artist-name-title">{{ data.name }}</h1>
           <p class="stats-summary">
-            <span>🏟️ DATABASE LIVE HISTORIC • PAGINA {{ currentPage() }}</span>
+            <span> DATABASE LIVE HISTORIC • PAGINA {{ currentPage() }}</span>
           </p>
         </div>
       </div>
@@ -36,7 +36,10 @@
       
       <div class="search-filter-bar">
         <div class="input-wrapper">
-          <span class="search-icon">🔍</span>
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="10.8" cy="10.8" r="6.8"/>
+            <path d="m16 16 4.2 4.2"/>
+          </svg>
           <input 
             #cityInput 
             type="text" 

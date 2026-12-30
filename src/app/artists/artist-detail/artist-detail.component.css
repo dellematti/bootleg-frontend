@@ -111,7 +111,11 @@
 .search-icon {
   position: absolute;
   left: 13px;
+  display: block;
+  width: 16px;
+  height: 16px;
   color: var(--app-accent);
+  pointer-events: none;
 }
 
 .search-filter-bar input {

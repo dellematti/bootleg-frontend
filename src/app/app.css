@@ -244,29 +244,6 @@
   text-transform: none;
 }
 
-/* Menu link interni del footer */
-.footer-navigation {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  gap: 24px;
-}
-
-.footer-navigation a {
-  font-family: 'DM Sans', sans-serif;
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--app-text);
-  text-decoration: none;
-  text-transform: none;
-  transition: color 0.15s ease;
-}
-
-.footer-navigation a:hover {
-  color: var(--app-accent);
-}
-
 /* Responsive per schermi piccoli */
 @media (max-width: 650px) {
   .navbar {
@@ -282,10 +259,6 @@
     flex-direction: column;
     text-align: center;
     gap: 12px;
-  }
-  .footer-navigation {
-    justify-content: center;
-    gap: 16px;
   }
 }
 

@@ -73,7 +73,8 @@
               "buildTarget": "concertiFrontend:build:production"
             },
             "development": {
-              "buildTarget": "concertiFrontend:build:development"
+              "buildTarget": "concertiFrontend:build:development",
+              "proxyConfig": "proxy.conf.json"
             }
           },
           "defaultConfiguration": "development"
